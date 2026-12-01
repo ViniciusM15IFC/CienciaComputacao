@@ -7,7 +7,5 @@ public class Lista {
         filaEspera.add("Igor");
         filaEspera.add("Velacio");
         filaEspera.add("Rafa");
-
-        
     }
 }

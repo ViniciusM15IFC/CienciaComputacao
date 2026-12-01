@@ -1,5 +1,5 @@
 package loja;
 
-public class Funcionario {
+abstract class Funcionario {
     
 }
