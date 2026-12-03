@@ -57,6 +57,7 @@ typedef struct sTabelaHash
 
 /* ---------- Hash ---------- */
 
+// Rotacao de r bits
 static inline uint64_t rotl64(uint64_t x, unsigned int r)
 {
     r &= 63u;
